@@ -32,13 +32,13 @@ Cadastro do Paciente:
 * string EMail;
 * string Senha;
 
-Os campos de "CPF" foram criados como sendo _strings_ porque será hexadecimal em um futuro próximo.
-
 ### 2.2.2. REQUISITOS FUNCIONAIS
 
 Os seguintes requisitos funcionais foram levantados:
 * 
 No caso da senha salvar criptografado, não pede no documento, mas pode ser interessante ter
+
+Os campos de "CPF" foram criados como sendo _strings_ porque será hexadecimal em um futuro próximo.
 
 Validações:
 
