@@ -1,3 +1,14 @@
+# FACULDADE DE INFORMÁTICA E ADMINISTRAÇÃO PAULISTA
+
+# Projeto: Health&Med
+
+# Integrantes
+
+JULIO DA SILVA CRUZ – RM352759
+
+JULIANO RONCOLETTA VERONEZ - RM352758
+
+ERICK MOLIZANE ALMEIDA MOTTA – RM352724
 
 # 1. OBJETIVO
 
@@ -13,7 +24,7 @@ O projeto é dividido em duas interfaces de programação de aplicação (APIs),
 * Agendamento: possibilita o agendamento de consultas e marcação de disponibilidade de médicos.
 
 ## 2.2. Casos de uso
-Cadastrar médico
+Cadastrar médico:
 O médico se cadastra no sistema.
 
 ![image](https://github.com/user-attachments/assets/ce41b41a-5847-4287-82d4-ac70cac52b25)
@@ -39,7 +50,7 @@ O paciente ao efetuar login poderá consultar os médicos cadastrados, em seguid
 
 ## 2.3. API CADASTRO
 
-**Essa API cobre os requisitos funcionais número 1, 2, 4 e 5 do documento de requisitos fornecido pela FIAP.**
+**Essa API cobre os requisitos funcionais número 1, 2, 4 e 5 do documento de requisitos funcionais e  fornecido pela FIAP.**
 
 No cadastro e autenticação optou-se por criar dois _endpoints_, um para cadastro médico e outro para cadastro de pacientes, foi convencionado que o _front_ iria acionar cada um deles usando telas distintas. 
 É importante haver a separação entre esses dois tipos de cadastro porque no __login__ tanto o paciente quanto o médico acessam usando e-mail e senha e em um quadro onde o médico também é paciente ele poderia fazer ambos os registros usando os mesmos dados.
@@ -84,8 +95,16 @@ Os seguintes requisitos funcionais foram levantados:
 * O sistema deve permitir que o médico faça login usando o e-mail e uma senha;
 * O sistema deve permitir que o paciente faça login usando E-mail e Senha.
 
+### 2.3.3. Requisitos não funcionais
 
-### 2.3.3. Banco de dados
+* Gerar registros de eventos (LOGs);
+* Testes unitários utilizando a biblioteca XUnit;
+* Cobertura mínima de testes de trinta por cento;
+* Banco de dados PostGreSQL;
+* .NET 8;
+* Arquitetura limpa.
+
+### 2.3.4. Banco de dados
 
 Tabela TB_CADASTRO_MEDICO:
 
@@ -93,7 +112,7 @@ Tabela TB_CADASTRO_MEDICO:
 * NM_EMAIL (VARCHAR(225) NOT NULL);
 * NM_NOME (VARCHAR(150) NOT NULL);
 * NM_SENHA (VARCHAR(100) NOT NULL);
-* ID_CRM (number (6) NOT NULL).
+* ID_CRM (number (6) NOT NULL);
 * ID_CRM_ESTADO (varchar(2) NOT NULL).
 
 Tabela TB_CADASTRO_PACIENTE:
