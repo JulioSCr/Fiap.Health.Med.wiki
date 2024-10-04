@@ -28,7 +28,7 @@ O paciente se cadastra no sistema.
 Alterar horários de disponibilidade médica:
 O médico ao efetuar login poderá alterar seus horários, acrescentando ou removendo horários, caso haja clientes com consultas marcadas o horário não poderá ser deletado.
 
-![image](https://github.com/user-attachments/assets/77202607-5b12-4118-a81c-4267c0fdadcb)
+![image](https://github.com/user-attachments/assets/9a6e265e-7151-4fb9-b20c-594c263f9f1f)
 
 
 Agendar consulta:
