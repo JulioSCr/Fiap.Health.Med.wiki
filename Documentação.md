@@ -12,14 +12,25 @@ O projeto é dividido em duas interfaces de programação de aplicação (APIs),
 * Cadastro: responsável por cadastrar e autenticar o usuário;
 * Agendamento: possibilita o agendamento de consultas e marcação de disponibilidade de médicos.
 
-## 2.2. API DE CADASTRO
+## 2.2. Casos de uso
+Cadastrar médico
+Cadastrar Cliente
+Alterar horários de disponibilidade médica
+![image](https://github.com/user-attachments/assets/95819a19-8410-42fd-8675-9ff1ad66e53b)
+
+Agendar consulta
+
+
+## 2.3. API CADASTRO
 
 **Essa API cobre os requisitos funcionais número 1, 2, 4 e 5 do documento de requisitos fornecido pela FIAP.**
 
 No cadastro e autenticação optou-se por criar dois _endpoints_, um para cadastro médico e outro para cadastro de pacientes, foi convencionado que o _front_ iria acionar cada um deles usando telas distintas. 
 É importante haver a separação entre esses dois tipos de cadastro porque no __login__ tanto o paciente quanto o médico acessam usando e-mail e senha e em um quadro onde o médico também é paciente ele poderia fazer ambos os registros usando os mesmos dados.
 
-### 2.2.1. Parâmetros de entrada
+A API segue o modelo de código limpo para melhor organização e para facilitar modificações futuras, tendo em vista que no momento o objetivo é criar um MVP.
+
+### 2.3.1. Parâmetros de entrada
 
 Existem no total quatro _endpoints_, sendo divididos em duas _controllers_, uma dedicada ao cadastro e autenticação de médicos e outra de pacientes, em ambos os casos a autenticação recebe os mesmos parâmetros de entrada.
 
@@ -43,7 +54,7 @@ Autenticação:
 * string EMail;
 * string Senha.
 
-### 2.2.2. Requisitos funcionais
+### 2.3.2. Requisitos funcionais
 
 Os seguintes requisitos funcionais foram levantados:
 * Criptografar senha para salvar;
@@ -57,7 +68,8 @@ Os seguintes requisitos funcionais foram levantados:
 * O sistema deve permitir que o médico faça login usando o e-mail e uma senha;
 * O sistema deve permitir que o paciente faça login usando E-mail e Senha.
 
-### 2.2.3. Banco de dados
+
+### 2.3.3. Banco de dados
 
 Salvar na tabela TB_CADASTRO onde terá os seguintes campos:
 ID_CPF (varchar(25) NOT NULL PRIMARY KEY; o (25) é porque o CPF pode ser estrangeiro);
@@ -65,6 +77,14 @@ TP_CLIENTE (char NOT NULL, pode ser "M" de médico ou "P" paciente);
 NM_EMAIL (VARCHAR(225) NOT NULL);
 NM_SENHA (VARCHAR(100) NOT NULL, o (100) é porque vai estar vindo como hash);
 ID_CRM (number (6); esse campo pode ser nulo porque o paciente não tem CRM).
+
+
+
+
+
+
+
+
 
 
 ## 2.3. ESTRUTURA DO PROJETO
