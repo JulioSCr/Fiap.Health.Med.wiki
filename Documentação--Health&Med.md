@@ -125,18 +125,29 @@ Os campos "ID_CPF" foi criado com "varchar(25)" para poder comportar CPFs estran
 Os campos "NM_SENHA" foi criado com "VARCHAR(100)" para se adequar à senha criptografada.
 
 
-## 2.3. API CADASTRO
+## 2.4. API Agendamento
 
 **Essa API cobre os requisitos funcionais número 3, 6, 7 e 8 e requisitos não funcionais número 1 e 2 do documento de requisitos fornecido pela FIAP.**
 
-A API segue o modelo de código limpo para melhor organização e para facilitar modificações futuras, tendo em vista que no momento o objetivo é criar um MVP.
+A API segue o modelo de código limpo com minimal API para melhor manutenção e agilizar o desenvolvimento do MVP.
 
-### 2.3.1. Parâmetros de entrada
+### 2.4.1. Parâmetros de entrada
+
+Agendamento
+string ID_Paciente;
+string ID_Medico;
+DateTime Data.
+
+Listagem de agendamento
+string ID_Medico.
+
+Edição do Horário do médico
 
 
 ### 2.3.2. Requisitos funcionais
 
 * Possibilitar cadastro/edição de Horários Disponíveis (Médico)
+* 
 
 
 ### 2.3.3. Requisitos não funcionais
