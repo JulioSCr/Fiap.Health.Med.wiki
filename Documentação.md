@@ -14,11 +14,23 @@ O projeto é dividido em duas interfaces de programação de aplicação (APIs),
 
 ## 2.2. Casos de uso
 Cadastrar médico
-Cadastrar Cliente
-Alterar horários de disponibilidade médica
-![image](https://github.com/user-attachments/assets/95819a19-8410-42fd-8675-9ff1ad66e53b)
+O médico se cadastra no sistema.
+![image](https://github.com/user-attachments/assets/ce41b41a-5847-4287-82d4-ac70cac52b25)
 
-Agendar consulta
+
+Cadastrar paciente:
+O paciente se cadastra no sistema.
+![image](https://github.com/user-attachments/assets/5d7fe949-9352-40d0-82e8-2d7ee3dff668)
+
+
+Alterar horários de disponibilidade médica:
+O médico ao efetuar login poderá alterar seus horários, acrescentando ou removendo horários, caso haja clientes com consultas marcadas o horário não poderá ser deletado.
+![image](https://github.com/user-attachments/assets/77202607-5b12-4118-a81c-4267c0fdadcb)
+
+
+Agendar consulta:
+O paciente ao efetuar login poderá consultar os médicos cadastrados, em seguida pesquisar os horários disponíveis de consulta do médico escolhido e agendar, o respectivo médico será informado sobre o agendamento através de um e-mail enviado pelo sistema
+![image](https://github.com/user-attachments/assets/e51cb5d8-cdd6-40e2-8c8f-78a7f898184d)
 
 
 ## 2.3. API CADASTRO
