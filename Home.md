@@ -78,7 +78,7 @@ Cadastro do Paciente:
 * string SenhaConfirmacao.
 
 Autenticação:
-* string EMail;
+* string Email;
 * string Senha.
 
 ### 2.3.2. Requisitos funcionais
