@@ -96,33 +96,9 @@ Autenticação:
 
 ### 2.3.3. Requisitos não funcionais
 
-* Gerar registros de eventos (LOGs);
-* Testes unitários utilizando a biblioteca XUnit;
-* Cobertura mínima de testes de trinta por cento;
 * Banco de dados PostGreSQL;
 * .NET 8;
 * Arquitetura limpa.
-
-### 2.3.4. Banco de dados
-
-Tabela TB_CADASTRO_MEDICO:
-
-* ID_CPF (varchar(25) NOT NULL PRIMARY KEY); 
-* NM_EMAIL (VARCHAR(225) NOT NULL);
-* NM_NOME (VARCHAR(150) NOT NULL);
-* NM_SENHA (VARCHAR(100) NOT NULL);
-* ID_CRM (number (6) NOT NULL);
-* ID_CRM_ESTADO (varchar(2) NOT NULL).
-
-Tabela TB_CADASTRO_PACIENTE:
-
-* ID_CPF (varchar(25) NOT NULL PRIMARY KEY); 
-* NM_NOME (VARCHAR(150) NOT NULL);
-* NM_EMAIL (VARCHAR(225) NOT NULL);
-* NM_SENHA (VARCHAR(100) NOT NULL);
-
-Os campos "ID_CPF" foi criado com "varchar(25)" para poder comportar CPFs estrangeiros caso seja necessário.
-Os campos "NM_SENHA" foi criado com "VARCHAR(100)" para se adequar à senha criptografada.
 
 
 ## 2.4. API Agendamento
@@ -146,13 +122,14 @@ Edição do Horário do médico
 
 ### 2.3.2. Requisitos funcionais
 
-* Possibilitar cadastro/edição de Horários Disponíveis (Médico)
-* 
+* Possibilitar cadastro/edição de horários disponíveis pelo médico;
+* O sistema deve permitir busca por médicos pelo paciente;
+* O sistema deve permitir ao paciente marcar consultas dentro da tabela de horários disponíveis do médico;
+* O sistema deve informar ao respectivo médico da consulta marcada pelo paciente.
 
 
 ### 2.3.3. Requisitos não funcionais
 
-* Gerar registros de eventos (LOGs);
 * Testes unitários utilizando a biblioteca XUnit;
 * Cobertura mínima de testes de trinta por cento;
 * Concorrência de Agendamentos;
@@ -160,8 +137,6 @@ Edição do Horário do médico
 * Banco de dados PostGreSQL;
 * .NET 8;
 * Arquitetura limpa.
-
-### 2.3.4. Banco de dados
 
 
 
