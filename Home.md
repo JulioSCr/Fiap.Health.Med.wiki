@@ -110,18 +110,18 @@ A API segue o modelo de código limpo com minimal API para melhor manutenção e
 ### 2.4.1. Parâmetros de entrada
 
 Agendamento
-string ID_Paciente;
-string ID_Medico;
-DateTime Data.
+* string ID_Paciente;
+* string ID_Medico;
+* DateTime Data.
 
 Listagem de agendamento
-string ID_Medico.
+* string ID_Medico.
 
 Edição do Horário do médico
-string ID_Medico;
-string Inicio;
-string Fim;
-string Horario;
+* string ID_Medico;
+* string Inicio;
+* string Fim;
+* string Horario;
 
 ### 2.4.2. Requisitos funcionais
 
