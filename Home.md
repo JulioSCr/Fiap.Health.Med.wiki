@@ -118,7 +118,10 @@ Listagem de agendamento
 string ID_Medico.
 
 Edição do Horário do médico
-
+string ID_Medico;
+string Inicio;
+string Fim;
+string Horario;
 
 ### 2.4.2. Requisitos funcionais
 
