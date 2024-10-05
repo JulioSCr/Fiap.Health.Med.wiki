@@ -120,7 +120,7 @@ string ID_Medico.
 Edição do Horário do médico
 
 
-### 2.3.2. Requisitos funcionais
+### 2.4.2. Requisitos funcionais
 
 * Possibilitar cadastro/edição de horários disponíveis pelo médico;
 * O sistema deve permitir busca por médicos pelo paciente;
@@ -128,7 +128,7 @@ Edição do Horário do médico
 * O sistema deve informar ao respectivo médico da consulta marcada pelo paciente.
 
 
-### 2.3.3. Requisitos não funcionais
+### 2.4.3. Requisitos não funcionais
 
 * Testes unitários utilizando a biblioteca XUnit;
 * Cobertura mínima de testes de trinta por cento;
